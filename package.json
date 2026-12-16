@@ -1,7 +1,7 @@
 {
   "name": "uni-ui-x-snippets-vscode",
   "displayName": "uni-ui-x-snippets",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "uni-ui x 基本能力代码片段。",
   "categories": [
     "Snippets"

@@ -1,0 +1,80 @@
+{
+  "name": "uni-ui-x-snippets-vscode",
+  "displayName": "uni-ui-x-snippets",
+  "version": "0.1.0",
+  "description": "uni-ui x 基本能力代码片段。",
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "uniapp",
+    "uni-app",
+    "uni-app-x",
+    "uni-ui-x",
+    "uni-ui",
+    "uvue",
+    "snippet",
+    "snippets"
+  ],
+  "homepage": "https://github.com/uni-helper/uni-ui-x-snippets-vscode#readme",
+  "bugs": {
+    "url": "https://github.com/uni-helper/uni-ui-x-snippets-vscode/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uni-helper/uni-ui-x-snippets-vscode"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "ModyQyW",
+    "email": "wurui.dev@gmail.com",
+    "url": "https://modyqyw.top"
+  },
+  "publisher": "uni-helper",
+  "type": "module",
+  "files": [
+    "snippets",
+    "LICENSE",
+    "logo.png"
+  ],
+  "scripts": {
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "release": "bumpp --all",
+    "test": "node --test"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "vue-html",
+        "path": "./snippets/vue-html.json"
+      },
+      {
+        "language": "vue",
+        "path": "./snippets/vue-html.json"
+      },
+      {
+        "language": "uvue",
+        "path": "./snippets/vue-html.json"
+      },
+      {
+        "language": "html",
+        "path": "./snippets/vue-html.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "bumpp": "^12.3.0",
+    "ultracite": "^8.3.2"
+  },
+  "packageManager": "npm@12.2.3",
+  "engines": {
+    "node": ">=18",
+    "vscode": "^1.40.0"
+  },
+  "icon": "logo.png",
+  "sponsor": {
+    "url": "https://github.com/ModyQyW/sponsors"
+  }
+}

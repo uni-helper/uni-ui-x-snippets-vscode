@@ -1,0 +1,466 @@
+{
+  "uni-ui-x badge-view": {
+    "prefix": [
+      "uni-badge-view",
+      "<uni-badge-view>",
+      "UniBadgeView",
+      "<UniBadgeView>"
+    ],
+    "body": [
+      "<uni-badge-view text=\"${1:99+}\">",
+      "\t$2",
+      "</uni-badge-view>$0"
+    ],
+    "description": "uni-ui x 数字角标组件，用于显示红点、数字或文字提醒。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-badge-view>。"
+  },
+  "uni-ui-x backarrow-circle": {
+    "prefix": [
+      "uni-backarrow-circle",
+      "<uni-backarrow-circle>",
+      "UniBackarrowCircle",
+      "<UniBackarrowCircle>"
+    ],
+    "body": ["<uni-backarrow-circle", "\tauto-back", "\t@click=\"$1\"", "/>$0"],
+    "description": "uni-ui x 带圆形背景的返回箭头组件，开启 auto-back 后自动返回上一页。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-backarrow-circle>。"
+  },
+  "uni-ui-x calendar-picker": {
+    "prefix": [
+      "uni-calendar-picker",
+      "<uni-calendar-picker>",
+      "UniCalendarPicker",
+      "<UniCalendarPicker>"
+    ],
+    "body": [
+      "<uni-calendar-picker",
+      "\tv-model=\"$1\"",
+      "\tplaceholder=\"${2:请选择日期}\"",
+      "\ttitle=\"${3:选择日期}\"",
+      "\t@change=\"$4\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 日期选择器，点击触发区弹出日历弹层，支持单日选择与日期范围选择。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-calendar-picker>。"
+  },
+  "uni-ui-x calendar-view": {
+    "prefix": [
+      "uni-calendar-view",
+      "<uni-calendar-view>",
+      "UniCalendarView",
+      "<UniCalendarView>"
+    ],
+    "body": [
+      "<uni-calendar-view",
+      "\tv-model=\"$1\"",
+      "\t@change=\"$2\"",
+      "\t@month-change=\"$3\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 内嵌在页面中的日历视图组件，支持月份切换、日期选择与范围限制。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-calendar-view>。"
+  },
+  "uni-ui-x collapse": {
+    "prefix": [
+      "uni-collapse",
+      "<uni-collapse>",
+      "UniCollapse",
+      "<UniCollapse>"
+    ],
+    "body": [
+      "<uni-collapse :accordion=\"${1:true}\">",
+      "\t<uni-collapse-item title=\"$2\">",
+      "\t\t$3",
+      "\t</uni-collapse-item>",
+      "</uni-collapse>$0"
+    ],
+    "description": "uni-ui x 折叠面板容器，包含多个 uni-collapse-item，支持手风琴模式。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-collapse>。"
+  },
+  "uni-ui-x collapse-item": {
+    "prefix": [
+      "uni-collapse-item",
+      "<uni-collapse-item>",
+      "UniCollapseItem",
+      "<UniCollapseItem>"
+    ],
+    "body": [
+      "<uni-collapse-item",
+      "\ttitle=\"$1\"",
+      "\t:open=\"${2:false}\"",
+      "\t@change=\"$3\"",
+      ">",
+      "\t$4",
+      "</uni-collapse-item>$0"
+    ],
+    "description": "uni-ui x 折叠面板项，包含标题栏和内容区，支持自定义标题插槽。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-collapse>。"
+  },
+  "uni-ui-x combobox": {
+    "prefix": [
+      "uni-combobox",
+      "<uni-combobox>",
+      "UniCombobox",
+      "<UniCombobox>"
+    ],
+    "body": [
+      "<uni-combobox",
+      "\tv-model=\"$1\"",
+      "\t:options=\"$2\"",
+      "\tplaceholder=\"${3:请选择}\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 组合框组件，支持单选选择，也可通过 input 插槽切换为可输入组合框。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-combobox>。"
+  },
+  "uni-ui-x data-checkbox": {
+    "prefix": [
+      "uni-data-checkbox",
+      "<uni-data-checkbox>",
+      "UniDataCheckbox",
+      "<UniDataCheckbox>"
+    ],
+    "body": [
+      "<uni-data-checkbox",
+      "\tv-model=\"$1\"",
+      "\t:localdata=\"$2\"",
+      "\tmode=\"${3|default,list,button,tag|}\"",
+      "\t@change=\"$4\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 枚举类平铺型选择组件，支持单选、多选和多种展示模式。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-data-checkbox>。"
+  },
+  "uni-ui-x data-picker": {
+    "prefix": [
+      "uni-data-picker",
+      "<uni-data-picker>",
+      "UniDataPicker",
+      "<UniDataPicker>"
+    ],
+    "body": [
+      "<uni-data-picker",
+      "\tv-model=\"$1\"",
+      "\t:localdata=\"$2\"",
+      "\tplaceholder=\"${3:请选择}\"",
+      "\tpopup-title=\"${4:请选择}\"",
+      "\t@change=\"$5\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 级联选择器，支持单列和多列级联选择，数据可来自本地或 uniCloud。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-data-picker>。"
+  },
+  "uni-ui-x data-picker-view": {
+    "prefix": [
+      "uni-data-picker-view",
+      "<uni-data-picker-view>",
+      "UniDataPickerView",
+      "<UniDataPickerView>"
+    ],
+    "body": [
+      "<uni-data-picker-view",
+      "\tv-model=\"$1\"",
+      "\t:localdata=\"$2\"",
+      "\t@change=\"$3\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 内嵌在页面中的级联选择面板，支持本地与 uniCloud 数据。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-data-picker>。"
+  },
+  "uni-ui-x data-vertical-marquee": {
+    "prefix": [
+      "uni-data-vertical-marquee",
+      "<uni-data-vertical-marquee>",
+      "UniDataVerticalMarquee",
+      "<UniDataVerticalMarquee>"
+    ],
+    "body": [
+      "<uni-data-vertical-marquee",
+      "\t:localdata=\"$1\"",
+      "\t:interval=\"${2:3000}\"",
+      "\t@click=\"$3\"",
+      "\t@change=\"$4\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 上下滚动文字组件，绑定数组数据并定时上下轮播。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-data-vertical-marquee>。"
+  },
+  "uni-ui-x drag-cell": {
+    "prefix": [
+      "uni-drag-cell",
+      "<uni-drag-cell>",
+      "UniDragCell",
+      "<UniDragCell>"
+    ],
+    "body": [
+      "<uni-drag-cell v-model=\"$1\">",
+      "\t<template #default=\"{ item, index }\">",
+      "\t\t<view>$2</view>",
+      "\t</template>",
+      "</uni-drag-cell>$0"
+    ],
+    "description": "uni-ui x 可拖拽单元格组件，通过 v-model 绑定数组并支持拖拽排序与删除。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-drag-cell>。"
+  },
+  "uni-ui-x easyinput": {
+    "prefix": [
+      "uni-easyinput",
+      "<uni-easyinput>",
+      "UniEasyinput",
+      "<UniEasyinput>"
+    ],
+    "body": [
+      "<uni-easyinput",
+      "\tv-model=\"$1\"",
+      "\ttype=\"${2|text,textarea,password|}\"",
+      "\tplaceholder=\"${3:请输入内容}\"",
+      "\t@confirm=\"$4\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 增强输入框，包装原生 input 和 textarea，提供清空、密码显隐和左右插槽。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-easyinput>。"
+  },
+  "uni-ui-x expandable-text": {
+    "prefix": [
+      "uni-expandable-text",
+      "<uni-expandable-text>",
+      "UniExpandableText",
+      "<UniExpandableText>"
+    ],
+    "body": [
+      "<uni-expandable-text",
+      "\t:text=\"$1\"",
+      "\t:lines=\"${2:2}\"",
+      "\t@change=\"$3\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 折叠文本组件，按指定行数截断文本并显示展开或收起触发器。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-expandable-text>。"
+  },
+  "uni-ui-x fab-button": {
+    "prefix": [
+      "uni-fab-button",
+      "<uni-fab-button>",
+      "UniFabButton",
+      "<UniFabButton>"
+    ],
+    "body": ["<uni-fab-button @click=\"$1\" />$0"],
+    "description": "uni-ui x 悬浮加号按钮组件，常用于页面右下角的悬浮操作入口。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-fab-button>。"
+  },
+  "uni-ui-x file-picker": {
+    "prefix": [
+      "uni-file-picker",
+      "<uni-file-picker>",
+      "UniFilePicker",
+      "<UniFilePicker>"
+    ],
+    "body": [
+      "<uni-file-picker",
+      "\tv-model=\"$1\"",
+      "\t:limit=\"${2:9}\"",
+      "\tfile-mediatype=\"${3|image,video,all,mix|}\"",
+      "\t@success=\"$4\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 文件选择上传组件，可选择图片、视频等文件并上传到当前服务空间。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-file-picker>。"
+  },
+  "uni-ui-x forms": {
+    "prefix": ["uni-forms", "<uni-forms>", "UniForms", "<UniForms>"],
+    "body": [
+      "<uni-forms",
+      "\tref=\"${1:formRef}\"",
+      "\tv-model=\"$2\"",
+      "\t:rules=\"$3\"",
+      ">",
+      "\t<uni-forms-item name=\"$4\" label=\"$5\" required>",
+      "\t\t$6",
+      "\t</uni-forms-item>",
+      "\t<button @click=\"$7\">${8:提交}</button>",
+      "</uni-forms>$0"
+    ],
+    "description": "uni-ui x 表单容器，通过 v-model 收集字段值并提供字段校验和重置能力。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-forms>。"
+  },
+  "uni-ui-x forms-item": {
+    "prefix": [
+      "uni-forms-item",
+      "<uni-forms-item>",
+      "UniFormsItem",
+      "<UniFormsItem>"
+    ],
+    "body": [
+      "<uni-forms-item",
+      "\tname=\"$1\"",
+      "\tlabel=\"$2\"",
+      "\trequired",
+      ">",
+      "\t$3",
+      "</uni-forms-item>$0"
+    ],
+    "description": "uni-ui x 表单项，包裹输入控件并显示标签、说明和校验错误信息。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-forms>。"
+  },
+  "uni-ui-x icons": {
+    "prefix": ["uni-icons", "<uni-icons>", "UniIcons", "<UniIcons>"],
+    "body": ["<uni-icons type=\"${1:search}\" class=\"$2\" />$0"],
+    "description": "uni-ui x 适用于 uni-app x 蒸汽模式的字体图标组件。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-icons>。"
+  },
+  "uni-ui-x index-bar": {
+    "prefix": [
+      "uni-index-bar",
+      "<uni-index-bar>",
+      "UniIndexBar",
+      "<UniIndexBar>"
+    ],
+    "body": ["<uni-index-bar @select=\"$1\" />$0"],
+    "description": "uni-ui x 索引条组件，配合 list-view 展示字母索引并抛出选择事件。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-index-bar>。"
+  },
+  "uni-ui-x link": {
+    "prefix": ["uni-link", "<uni-link>", "UniLink", "<UniLink>"],
+    "body": [
+      "<uni-link",
+      "\thref=\"$1\"",
+      "\ttarget=\"${2|_self,_blank|}\"",
+      "\t@error=\"$3\"",
+      ">",
+      "\t$4",
+      "</uni-link>$0"
+    ],
+    "description": "uni-ui x 链接组件，点击后通过内置或外部浏览器打开链接。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-link>。"
+  },
+  "uni-ui-x nav-bar": {
+    "prefix": ["uni-nav-bar", "<uni-nav-bar>", "UniNavBar", "<UniNavBar>"],
+    "body": [
+      "<uni-nav-bar title=\"$1\">",
+      "\t<template #right>",
+      "\t\t<text>$2</text>",
+      "\t</template>",
+      "</uni-nav-bar>$0"
+    ],
+    "description": "uni-ui x 自定义导航栏组件，用于页面顶部导航并支持左右插槽。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-nav-bar>。"
+  },
+  "uni-ui-x number-box": {
+    "prefix": [
+      "uni-number-box",
+      "<uni-number-box>",
+      "UniNumberBox",
+      "<UniNumberBox>"
+    ],
+    "body": [
+      "<uni-number-box",
+      "\tv-model=\"$1\"",
+      "\t:min=\"${2:0}\"",
+      "\t:max=\"${3:100}\"",
+      "\t@change=\"$4\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 带加减按钮的数字输入框，常用于购物车商品数量选择。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-number-box>。"
+  },
+  "uni-ui-x rate": {
+    "prefix": ["uni-rate", "<uni-rate>", "UniRate", "<UniRate>"],
+    "body": [
+      "<uni-rate",
+      "\tv-model=\"$1\"",
+      "\t:full=\"${2:true}\"",
+      "\t@change=\"$3\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 评分组件，支持只读展示与点击评分。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-rate>。"
+  },
+  "uni-ui-x refresh-box": {
+    "prefix": [
+      "uni-refresh-box",
+      "<uni-refresh-box>",
+      "UniRefreshBox",
+      "<UniRefreshBox>"
+    ],
+    "body": [
+      "<uni-refresh-box",
+      "\tslot=\"refresher\"",
+      "\t:pulling-distance=\"$1\"",
+      "\t:refreshing=\"$2\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 自定义下拉刷新组件，配合 scroll-view 或 list-view 使用。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-refresh-box>。"
+  },
+  "uni-ui-x sidebar": {
+    "prefix": ["uni-sidebar", "<uni-sidebar>", "UniSidebar", "<UniSidebar>"],
+    "body": [
+      "<uni-sidebar",
+      "\tv-model:current-index=\"$1\"",
+      "\t:list=\"$2\"",
+      "\t@select=\"$3\"",
+      ">",
+      "\t<template #default=\"{ item, index, active }\">",
+      "\t\t<view>$4</view>",
+      "\t</template>",
+      "</uni-sidebar>$0"
+    ],
+    "description": "uni-ui x 侧边滚动导航组件，基于 list-view / list-item 实现并抛出交互事件。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-sidebar>。"
+  },
+  "uni-ui-x tab": {
+    "prefix": ["uni-tab", "<uni-tab>", "UniTab", "<UniTab>"],
+    "body": [
+      "<uni-tab style=\"flex: 1\" :active-index=\"$1\" @change=\"$2\">",
+      "\t<uni-tab-content>",
+      "\t\t$3",
+      "\t</uni-tab-content>",
+      "\t<uni-tab-content>",
+      "\t\t$4",
+      "\t</uni-tab-content>",
+      "\t<uni-tab-bar>",
+      "\t\t<uni-tab-item>",
+      "\t\t\t<text>$5</text>",
+      "\t\t</uni-tab-item>",
+      "\t\t<uni-tab-item>",
+      "\t\t\t<text>$6</text>",
+      "\t\t</uni-tab-item>",
+      "\t</uni-tab-bar>",
+      "</uni-tab>$0"
+    ],
+    "description": "uni-ui x 选项卡容器组件，配合 uni-tab-content 和 uni-tab-bar 使用。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-tab>。"
+  },
+  "uni-ui-x tab-bar": {
+    "prefix": ["uni-tab-bar", "<uni-tab-bar>", "UniTabBar", "<UniTabBar>"],
+    "body": [
+      "<uni-tab-bar>",
+      "\t<uni-tab-item>",
+      "\t\t<text>$1</text>",
+      "\t</uni-tab-item>",
+      "</uni-tab-bar>$0"
+    ],
+    "description": "uni-ui x 底部选项卡栏组件，作为 uni-tab 的底部栏容器。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-tab>。"
+  },
+  "uni-ui-x tab-item": {
+    "prefix": ["uni-tab-item", "<uni-tab-item>", "UniTabItem", "<UniTabItem>"],
+    "body": [
+      "<uni-tab-item badge-text=\"$1\">",
+      "\t<text>$2</text>",
+      "</uni-tab-item>$0"
+    ],
+    "description": "uni-ui x 选项卡项组件，支持角标显示并由 uni-tab 统一处理切换。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-tab>。"
+  },
+  "uni-ui-x tab-content": {
+    "prefix": [
+      "uni-tab-content",
+      "<uni-tab-content>",
+      "UniTabContent",
+      "<UniTabContent>"
+    ],
+    "body": ["<uni-tab-content>", "\t$1", "</uni-tab-content>$0"],
+    "description": "uni-ui x 选项卡内容组件，负责内容注册、懒渲染和显示切换。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-tab>。"
+  },
+  "uni-ui-x tab-midbutton": {
+    "prefix": [
+      "uni-tab-midbutton",
+      "<uni-tab-midbutton>",
+      "UniTabMidbutton",
+      "<UniTabMidbutton>"
+    ],
+    "body": [
+      "<uni-tab-midbutton :width=\"${1:90}\" :height=\"${2:90}\">",
+      "\t<view @click=\"$3\">$4</view>",
+      "</uni-tab-midbutton>$0"
+    ],
+    "description": "uni-ui x 选项卡中间悬浮按钮组件，为中间按钮预留位置。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-tab>。"
+  },
+  "uni-ui-x time-format": {
+    "prefix": [
+      "uni-time-format",
+      "<uni-time-format>",
+      "UniTimeFormat",
+      "<UniTimeFormat>"
+    ],
+    "body": [
+      "<uni-time-format",
+      "\t:timestamp=\"$1\"",
+      "\tformat=\"${2|datetime,date,time,relative|}\"",
+      "/>$0"
+    ],
+    "description": "uni-ui x 时间格式化展示组件，支持绝对时间与相对时间。更多信息查看 <https://doc.dcloud.net.cn/uni-app-x/component/uni-ui-x/uni-time-format>。"
+  }
+}
